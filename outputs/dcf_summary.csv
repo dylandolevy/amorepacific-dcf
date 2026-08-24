@@ -1,0 +1,7 @@
+metric,value,unit
+Market price,138000.0,KRW/share
+WACC,10.629203011712214,%
+Gordon implied share price,105126.44992157958,KRW/share
+Exit multiple implied share price,109139.9768978332,KRW/share
+Gordon upside/(downside),-23.821413100304657,%
+Gordon implied EV/EBITDA,8.971422405711834,x

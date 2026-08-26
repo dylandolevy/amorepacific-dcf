@@ -11,6 +11,21 @@ per share**. Against the KRW 138,000 share price used in the model (21 August
 check produces KRW 109,140 per share. This is a valuation output, not an
 investment recommendation.
 
+## Why I built this
+
+I built this project because the K-beauty boom in the United States kept showing
+up in everyday places: more Korean skincare products on shelves at retailers
+such as Costco and more brand advertising and product discovery on platforms
+such as TikTok. That made me curious about whether the trend was translating
+into durable business value—or whether the market had already priced in most of
+the excitement.
+
+Rather than relying on the hype alone, I used Amorepacific as a case study to
+forecast how revenue, margins, and cash flow could change over time. The goal
+was to understand what the company could be worth under explicit assumptions,
+see which assumptions matter most, and compare that estimate with the market
+price.
+
 ## DCF walkthrough: what this model is doing
 
 A DCF answers one question: **if a business produces cash in the future, what

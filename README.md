@@ -26,6 +26,29 @@ was to understand what the company could be worth under explicit assumptions,
 see which assumptions matter most, and compare that estimate with the market
 price.
 
+## Financial data
+
+The complete source schedule is available as a GitHub-readable
+[CSV](data/processed/dcf_financials.csv). A formula-driven, financially
+formatted [Excel workbook](outputs/amorepacific_dcf_financials.xlsx) includes
+the historical inputs, forecast drivers, WACC build, unlevered-FCF projection,
+and enterprise-value-to-equity-value bridge.
+
+| Fiscal Year | Period | Revenue | EBIT | EBIT Margin | D&A | Capex | Change in NWC | UFCF |
+|---:|:---|---:|---:|---:|---:|---:|---:|---:|
+| 2021 | Actual | 4,863,128 | 343,358 | 7.1% | 361,880 | — | — | 600,225 |
+| 2022 | Actual | 4,134,933 | 214,233 | 5.2% | 288,618 | — | — | 51,608 |
+| 2023 | Actual | 3,673,964 | 108,171 | 2.9% | 251,833 | — | — | 213,683 |
+| 2024 | Actual | 3,885,111 | 220,481 | 5.7% | 257,414 | — | — | 253,506 |
+| 2025 | Actual | 4,252,820 | 335,827 | 7.9% | 268,074 | — | — | 519,222 |
+| 2026 | Forecast | 4,529,253 | 371,399 | 8.2% | 294,401 | 90,585 | 4,146 | 470,791 |
+| 2027 | Forecast | 4,801,008 | 412,887 | 8.6% | 312,066 | 96,020 | 4,076 | 513,376 |
+| 2028 | Forecast | 5,041,059 | 453,695 | 9.0% | 327,669 | 100,821 | 3,601 | 554,444 |
+| 2029 | Forecast | 5,242,701 | 487,571 | 9.3% | 340,776 | 104,854 | 3,025 | 588,824 |
+| 2030 | Forecast | 5,426,196 | 515,489 | 9.5% | 352,703 | 108,524 | 2,752 | 617,733 |
+
+*KRW millions. The CSV also includes revenue growth, tax rate, and EBITDA. Actual capex and change-in-NWC are not included because the supplied historical dataset did not provide those line items.*
+
 ## Valuation framework
 
 All financial statement and valuation amounts are in KRW millions unless a

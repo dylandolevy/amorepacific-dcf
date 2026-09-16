@@ -13,3 +13,6 @@ env/
 build/
 dist/
 *.egg-info/
+*.inspect.ndjson
+~$*.xlsx
+archive/python/outputs/

@@ -1,61 +1,13 @@
-# Amorepacific: my DCF take
+# Amorepacific DCF investment memo
 
-The [Excel valuation model](models/Amorepacific_DCF.xlsx) supports this memo.
-The figures retain the original project's dated assumptions and price snapshot.
+I became interested in Amorepacific because Korean skincare was becoming more visible in the United States, including on Costco shelves and through TikTok. I wanted to connect that consumer interest with revenue, profitability, cash generation, and the expectations reflected in the share price.
 
-I got interested in this because I am personally very into skincare and health
-products, and Korean skincare becoming much more visible in the US pulled me
-into it as a hobby. I kept seeing the K-beauty story and wanted to know whether
-it was really showing up in Amorepacific's numbers, or whether the stock already
-reflected the hype.
+The [Excel model](models/Amorepacific_DCF.xlsx), corrected in the 26 October 2026 audit, allocates **KRW 113,655–118,030 per common share**, versus the **KRW 138,000 close on 21 August 2026**. That implies **14.5%–17.6% downside under this scenario**. These figures replace the previous results because the original model combined common and preferred shares incorrectly, omitted non-controlling interests, used unsourced capital inputs, and did not align cash-flow timing to the August date.
 
-The answer from my base DCF is that the market looks ahead of my assumptions.
-Using a KRW 138,000 share price snapshot (21 August 2026), the Gordon-growth
-case gives me KRW 105,126 per share, or 23.8% below the market price. My
-9.5x-EBITDA exit-multiple check gives KRW 109,140. I would not call a 24% gap a
-precise target; it is a signal that the current price seems to require either
-stronger growth, better margins, or a lower discount rate than I was willing to
-assume.
+I retained the original operating assumptions: revenue growth fades from 6.5% to 3.5%, EBIT margin improves from 8.2% to 9.5%, and forecast taxes use 27%. These are my project scenarios rather than company guidance. The model is not a full forecast update using every interim result available by the valuation date. The [company’s Q2 2026 release](https://www.apgroup.com/int/en/investors/amorepacific-corporation/ir-reports/quarterly-results/__icsFiles/afieldfile/2026/07/29/AP_2Q26_EN.pdf) reported 17.0% Corporation revenue growth, which should inform a later forecast refresh.
 
-The last five years are not a clean growth story. Revenue dropped hard in 2022
-and 2023 when China was weak, then recovered in 2024 and 2025 as COSRX and the
-US/Japan business picked up. So I did not carry 2025's 9.5% growth forward. I
-start FY2026 at 6.5%, then fade it to 3.5% by FY2030. That is close to the
-company's Q1 2026 growth context but does not assume the best year repeats
-forever.
+The corrected WACC is **10.60%**. It uses the sourced 4.239% Korean government yield, but beta of 1.1, a 6.0% equity risk premium, and a 6.5% borrowing cost remain assumptions. Common and preferred market capitalizations now use their respective prices. The capital bridge uses the fully traced **FY2025 audited snapshot**, not the latest balance sheet, and deducts non-controlling interests at book value. The preferred/common price ratio is an allocation proxy rather than a separate intrinsic valuation of the preferred shares.
 
-Margins fell in the bad years and have been recovering. I let them improve from
-8.2% to 9.5% because premium and derma products should help, but I stayed well
-below L'Oreal-like margins. The 27% tax rate deliberately ignores 2024's
-one-off-distorted 3.1% reported rate. The model assumes capex at 2.0% of revenue
-and working-capital investment at 1.5% of incremental revenue. D&A remains at
-6.5% of revenue, materially above capex. This reinvestment assumption needs
-further validation, particularly before extending the resulting cash flow
-into perpetuity.
+My biggest concern is reinvestment. The original forecast keeps D&A at 6.5% of revenue and capex at 2.0%. Historical provider FCF also uses a narrow capex definition that excludes some intangible investment and lease principal. About **73%** of Gordon enterprise value comes from discounted terminal value. Setting terminal capex equal to D&A as a diagnostic lowers the Gordon allocation to approximately **KRW 81,465**, holding the explicit forecast fixed.
 
-WACC was the part I understood least at first: it is basically how much future
-cash gets marked down for uncertainty and for what else an investor could earn.
-The dated Korean 10-year yield used here is 4.239%, so the 1.1 beta and 6.0%
-equity-risk-premium assumptions produce a 10.84% cost of equity. With very
-little debt, the resulting WACC is 10.63%. That is slightly above the original
-rough 9.5%-10.5% expectation because the refreshed risk-free rate is higher.
-Beta is also a judgment call: Yahoo's 5-year monthly beta was about 1.04 while
-StockAnalysis reported about 1.42, so I used 1.1 rather than pretending there
-is one exact answer.
-
-The company has more cash than debt, which matters: the biggest risk is not
-whether it can pay its bills, but whether people keep buying the products. The
-other big risk is terminal value. It is a large part of any DCF, so I checked it
-two ways. A 2.5% Gordon-growth value implies about 9.0x FY2030 EBITDA, close to
-my 9.5x exit-multiple check. That does not eliminate the uncertainty, but it
-keeps the two long-term assumptions from telling completely different stories.
-
-What would change my mind? Sustained US/Japan and derma-brand growth, a more
-durable recovery in China, or margin improvement that proves closer to global
-peers would raise value. A weaker K-beauty cycle, a higher Korean risk-free
-rate, or a return to heavy promotional spending would pull it down. For now, my
-plain-English answer is: I like the business story, but the KRW 138,000 snapshot
-requires stronger assumptions than this base case. The model uses full
-year-end discount periods of 1–5, without a stub-year adjustment to the price
-date. A filing-based data reconciliation, reinvestment review, and formal comps
-analysis would be the next steps in strengthening the valuation.
+The scenario supports a value below the historical market price, but I would not use it as a final price target before completing the lease-reinvestment schedule, refreshing capital inputs, and reconciling non-operating assets and acquisition-related claims. Stronger operating growth could raise value; more complete reinvestment and liability adjustments could reduce it. The [sources section](README.md#sources) and [audit record](docs/AUDIT.md) make those dependencies explicit.

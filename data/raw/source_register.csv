@@ -1,0 +1,103 @@
+input,workbook_cell,value,unit,period_or_date,classification,source,locator,audit_note
+revenue,Inputs!B6,4863128,KRW millions,2021,provider history,https://stockanalysis.com/quote/krx/090430/financials/income-statement/,Revenue,source annual column
+EBIT,Inputs!D6,343358,KRW millions,2021,provider history,https://stockanalysis.com/quote/krx/090430/financials/income-statement/,Operating Income,source annual column
+EBITDA,Inputs!F6,705238,KRW millions,2021,provider history,https://stockanalysis.com/quote/krx/090430/financials/income-statement/,EBITDA,source annual column
+D&A,Inputs!G6,361880,KRW millions,2021,provider history,https://stockanalysis.com/quote/krx/090430/financials/cash-flow-statement/,Depreciation & Amortization,source annual column
+effective tax rate,Inputs!H6,0.393,decimal rate,2021,provider history,https://stockanalysis.com/quote/krx/090430/financials/income-statement/,Effective Tax Rate,rounded source rate retained
+provider FCF,Inputs!I6,600225,KRW millions,2021,provider history,https://stockanalysis.com/quote/krx/090430/financials/income-statement/,Free Cash Flow,source annual column
+FY2021 revenue growth,Inputs!C6,0.097,decimal rate,2021,rounded provider history,https://stockanalysis.com/quote/krx/090430/financials/income-statement/,Revenue Growth,provider shows 9.72%; original source rounding retained
+revenue,Inputs!B7,4134933,KRW millions,2022,provider history,https://stockanalysis.com/quote/krx/090430/financials/income-statement/,Revenue,source annual column
+EBIT,Inputs!D7,214233,KRW millions,2022,provider history,https://stockanalysis.com/quote/krx/090430/financials/income-statement/,Operating Income,source annual column
+EBITDA,Inputs!F7,502851,KRW millions,2022,provider history,https://stockanalysis.com/quote/krx/090430/financials/income-statement/,EBITDA,source annual column
+D&A,Inputs!G7,288618,KRW millions,2022,provider history,https://stockanalysis.com/quote/krx/090430/financials/cash-flow-statement/,Depreciation & Amortization,source annual column
+effective tax rate,Inputs!H7,0.424,decimal rate,2022,provider history,https://stockanalysis.com/quote/krx/090430/financials/income-statement/,Effective Tax Rate,rounded source rate retained
+provider FCF,Inputs!I7,51608,KRW millions,2022,provider history,https://stockanalysis.com/quote/krx/090430/financials/income-statement/,Free Cash Flow,source annual column
+revenue,Inputs!B8,3673964,KRW millions,2023,provider history,https://stockanalysis.com/quote/krx/090430/financials/income-statement/,Revenue,source annual column
+EBIT,Inputs!D8,108171,KRW millions,2023,provider history,https://stockanalysis.com/quote/krx/090430/financials/income-statement/,Operating Income,source annual column
+EBITDA,Inputs!F8,360004,KRW millions,2023,provider history,https://stockanalysis.com/quote/krx/090430/financials/income-statement/,EBITDA,source annual column
+D&A,Inputs!G8,251833,KRW millions,2023,provider history,https://stockanalysis.com/quote/krx/090430/financials/cash-flow-statement/,Depreciation & Amortization,source annual column
+effective tax rate,Inputs!H8,0.38,decimal rate,2023,provider history,https://stockanalysis.com/quote/krx/090430/financials/income-statement/,Effective Tax Rate,rounded source rate retained
+provider FCF,Inputs!I8,213683,KRW millions,2023,provider history,https://stockanalysis.com/quote/krx/090430/financials/income-statement/,Free Cash Flow,source annual column
+revenue,Inputs!B9,3885111,KRW millions,2024,provider history,https://stockanalysis.com/quote/krx/090430/financials/income-statement/,Revenue,source annual column
+EBIT,Inputs!D9,220481,KRW millions,2024,provider history,https://stockanalysis.com/quote/krx/090430/financials/income-statement/,Operating Income,source annual column
+EBITDA,Inputs!F9,477895,KRW millions,2024,provider history,https://stockanalysis.com/quote/krx/090430/financials/income-statement/,EBITDA,source annual column
+D&A,Inputs!G9,257414,KRW millions,2024,provider history,https://stockanalysis.com/quote/krx/090430/financials/cash-flow-statement/,Depreciation & Amortization,source annual column
+effective tax rate,Inputs!H9,0.031,decimal rate,2024,provider history,https://stockanalysis.com/quote/krx/090430/financials/income-statement/,Effective Tax Rate,rounded source rate retained
+provider FCF,Inputs!I9,253506,KRW millions,2024,provider history,https://stockanalysis.com/quote/krx/090430/financials/income-statement/,Free Cash Flow,source annual column
+revenue,Inputs!B10,4252820,KRW millions,2025,provider history,https://stockanalysis.com/quote/krx/090430/financials/income-statement/,Revenue,source annual column
+EBIT,Inputs!D10,335827,KRW millions,2025,provider history,https://stockanalysis.com/quote/krx/090430/financials/income-statement/,Operating Income,source annual column
+EBITDA,Inputs!F10,603901,KRW millions,2025,provider history,https://stockanalysis.com/quote/krx/090430/financials/income-statement/,EBITDA,source annual column
+D&A,Inputs!G10,268074,KRW millions,2025,provider history,https://stockanalysis.com/quote/krx/090430/financials/cash-flow-statement/,Depreciation & Amortization,source annual column
+effective tax rate,Inputs!H10,0.281,decimal rate,2025,provider history,https://stockanalysis.com/quote/krx/090430/financials/income-statement/,Effective Tax Rate,rounded source rate retained
+provider FCF,Inputs!I10,519222,KRW millions,2025,provider history,https://stockanalysis.com/quote/krx/090430/financials/income-statement/,Free Cash Flow,source annual column
+growth,Inputs!B15,0.065,decimal rate,2026,original modeling assumption,data/processed/assumptions.csv,growth,not company guidance
+growth,Inputs!C15,0.06,decimal rate,2027,original modeling assumption,data/processed/assumptions.csv,growth,not company guidance
+growth,Inputs!D15,0.05,decimal rate,2028,original modeling assumption,data/processed/assumptions.csv,growth,not company guidance
+growth,Inputs!E15,0.04,decimal rate,2029,original modeling assumption,data/processed/assumptions.csv,growth,not company guidance
+growth,Inputs!F15,0.035,decimal rate,2030,original modeling assumption,data/processed/assumptions.csv,growth,not company guidance
+EBIT margin,Inputs!B16,0.082,decimal rate,2026,original modeling assumption,data/processed/assumptions.csv,EBIT margin,not company guidance
+EBIT margin,Inputs!C16,0.086,decimal rate,2027,original modeling assumption,data/processed/assumptions.csv,EBIT margin,not company guidance
+EBIT margin,Inputs!D16,0.09,decimal rate,2028,original modeling assumption,data/processed/assumptions.csv,EBIT margin,not company guidance
+EBIT margin,Inputs!E16,0.093,decimal rate,2029,original modeling assumption,data/processed/assumptions.csv,EBIT margin,not company guidance
+EBIT margin,Inputs!F16,0.095,decimal rate,2030,original modeling assumption,data/processed/assumptions.csv,EBIT margin,not company guidance
+tax rate,Inputs!B17,0.27,decimal rate,2026,original modeling assumption,data/processed/assumptions.csv,tax rate,not company guidance
+tax rate,Inputs!C17,0.27,decimal rate,2027,original modeling assumption,data/processed/assumptions.csv,tax rate,not company guidance
+tax rate,Inputs!D17,0.27,decimal rate,2028,original modeling assumption,data/processed/assumptions.csv,tax rate,not company guidance
+tax rate,Inputs!E17,0.27,decimal rate,2029,original modeling assumption,data/processed/assumptions.csv,tax rate,not company guidance
+tax rate,Inputs!F17,0.27,decimal rate,2030,original modeling assumption,data/processed/assumptions.csv,tax rate,not company guidance
+D&A/revenue,Inputs!B18,0.065,decimal rate,2026,original modeling assumption,data/processed/assumptions.csv,D&A/revenue,not company guidance
+D&A/revenue,Inputs!C18,0.065,decimal rate,2027,original modeling assumption,data/processed/assumptions.csv,D&A/revenue,not company guidance
+D&A/revenue,Inputs!D18,0.065,decimal rate,2028,original modeling assumption,data/processed/assumptions.csv,D&A/revenue,not company guidance
+D&A/revenue,Inputs!E18,0.065,decimal rate,2029,original modeling assumption,data/processed/assumptions.csv,D&A/revenue,not company guidance
+D&A/revenue,Inputs!F18,0.065,decimal rate,2030,original modeling assumption,data/processed/assumptions.csv,D&A/revenue,not company guidance
+capex/revenue,Inputs!B19,0.02,decimal rate,2026,original modeling assumption,data/processed/assumptions.csv,capex/revenue,not company guidance
+capex/revenue,Inputs!C19,0.02,decimal rate,2027,original modeling assumption,data/processed/assumptions.csv,capex/revenue,not company guidance
+capex/revenue,Inputs!D19,0.02,decimal rate,2028,original modeling assumption,data/processed/assumptions.csv,capex/revenue,not company guidance
+capex/revenue,Inputs!E19,0.02,decimal rate,2029,original modeling assumption,data/processed/assumptions.csv,capex/revenue,not company guidance
+capex/revenue,Inputs!F19,0.02,decimal rate,2030,original modeling assumption,data/processed/assumptions.csv,capex/revenue,not company guidance
+NWC/incremental revenue,Inputs!B20,0.015,decimal rate,2026,original modeling assumption,data/processed/assumptions.csv,NWC/incremental revenue,not company guidance
+NWC/incremental revenue,Inputs!C20,0.015,decimal rate,2027,original modeling assumption,data/processed/assumptions.csv,NWC/incremental revenue,not company guidance
+NWC/incremental revenue,Inputs!D20,0.015,decimal rate,2028,original modeling assumption,data/processed/assumptions.csv,NWC/incremental revenue,not company guidance
+NWC/incremental revenue,Inputs!E20,0.015,decimal rate,2029,original modeling assumption,data/processed/assumptions.csv,NWC/incremental revenue,not company guidance
+NWC/incremental revenue,Inputs!F20,0.015,decimal rate,2030,original modeling assumption,data/processed/assumptions.csv,NWC/incremental revenue,not company guidance
+common close,Inputs!B26,138000,KRW/share,2026-08-21,verified price,https://stockanalysis.com/quote/krx/090430/history/,Aug 21 2026 close,
+cash,Inputs!B28,524558,KRW millions,2025-12-31,filing value,https://financialfilings.com/filings/amorepacific-corp/annual-report/2026/32970615/,Consolidated note 6,cash only; investments excluded
+risk free yield,Inputs!B30,0.04239,decimal rate,2026-08-10,verified yield,https://en.yna.co.kr/view/AEN20260810007800320,10-year TB row,11 days before price date
+beta,Inputs!B31,1.1,x,scenario,original assumption,,original project working beta,no regression; not a company-reported or independently dated market estimate
+ERP,Inputs!B32,0.06,decimal rate,scenario,original assumption,,original project prompt,not a sourced Damodaran value
+pre tax cost debt,Inputs!B33,0.065,decimal rate,scenario,original assumption,,original project prompt,not current borrowing yield
+WACC tax,Inputs!B34,0.27,decimal rate,scenario,normalization assumption,data/processed/assumptions.csv,tax_rate,not a statutory rate assertion
+terminal growth,Inputs!B41,0.025,decimal rate,perpetuity,original assumption,,original project prompt,not guidance
+exit multiple,Inputs!B42,9.5,x,2030,original assumption,,original 9–10x range midpoint,no completed trading comps
+valuation date,Inputs!B55,2026-08-21,date,2026-08-21,model convention,,price observation date,uniform first-year cash flow
+capital snapshot,Inputs!B56,2025-12-31,date,2025-12-31,filing period,https://financialfilings.com/filings/amorepacific-corp/annual-report/2026/32970615/,FY2025 consolidated balance sheet,not latest available
+common issued,Inputs!B57,58492759,shares,2025-12-31,filing value,https://financialfilings.com/filings/amorepacific-corp/annual-report/2026/32970615/,Section I.4,
+common treasury,Inputs!B58,56764,shares,2025-12-31,filing value,https://financialfilings.com/filings/amorepacific-corp/annual-report/2026/32970615/,Section I.4,
+preferred issued,Inputs!B59,10557830,shares,2025-12-31,filing value,https://financialfilings.com/filings/amorepacific-corp/annual-report/2026/32970615/,Section I.4,
+preferred treasury,Inputs!B60,6218,shares,2025-12-31,filing value,https://financialfilings.com/filings/amorepacific-corp/annual-report/2026/32970615/,Section I.4,
+preferred close,Inputs!B62,44650,KRW/share,2026-08-21,verified price,https://stockanalysis.com/quote/krx/090435/history/,Aug 21 2026 close,
+NCI,Inputs!B65,54186,KRW millions,2025-12-31,filing value and valuation proxy,https://financialfilings.com/filings/amorepacific-corp/annual-report/2026/32970615/,Consolidated balance sheet noncontrolling interests,book value proxy; not fair value
+borrowings,Inputs!B66,256254,KRW millions,2025-12-31,filing value,https://financialfilings.com/filings/amorepacific-corp/annual-report/2026/32970615/,Consolidated balance sheet / note 15,
+current lease debt,Inputs!B67,48395,KRW millions,2025-12-31,filing value,https://financialfilings.com/filings/amorepacific-corp/annual-report/2026/32970615/,Consolidated balance sheet / note 13,
+noncurrent lease debt,Inputs!B68,45432,KRW millions,2025-12-31,filing value,https://financialfilings.com/filings/amorepacific-corp/annual-report/2026/32970615/,Consolidated balance sheet / note 13,
+other net capital adjustment,Inputs!B69,0,KRW millions,scenario,unestimated,,not determined,zero is not evidence of no assets or claims
+day basis,Inputs!B71,365,days/year,scenario,model convention,,Actual/365,year end cash receipt
+provider narrow capex,Inputs!B91,91210,KRW millions,2021,provider history,https://stockanalysis.com/quote/krx/090430/financials/cash-flow-statement/,provider narrow capex,up to KRW 1 million display rounding; narrow capex definition
+provider narrow capex,Inputs!C91,99415,KRW millions,2022,provider history,https://stockanalysis.com/quote/krx/090430/financials/cash-flow-statement/,provider narrow capex,up to KRW 1 million display rounding; narrow capex definition
+provider narrow capex,Inputs!D91,134545,KRW millions,2023,provider history,https://stockanalysis.com/quote/krx/090430/financials/cash-flow-statement/,provider narrow capex,up to KRW 1 million display rounding; narrow capex definition
+provider narrow capex,Inputs!E91,81004,KRW millions,2024,provider history,https://stockanalysis.com/quote/krx/090430/financials/cash-flow-statement/,provider narrow capex,up to KRW 1 million display rounding; narrow capex definition
+provider narrow capex,Inputs!F91,64618,KRW millions,2025,provider history,https://stockanalysis.com/quote/krx/090430/financials/cash-flow-statement/,provider narrow capex,up to KRW 1 million display rounding; narrow capex definition
+provider CFO,Inputs!B92,691434,KRW millions,2021,provider history,https://stockanalysis.com/quote/krx/090430/financials/cash-flow-statement/,provider CFO,up to KRW 1 million display rounding; narrow capex definition
+provider CFO,Inputs!C92,151024,KRW millions,2022,provider history,https://stockanalysis.com/quote/krx/090430/financials/cash-flow-statement/,provider CFO,up to KRW 1 million display rounding; narrow capex definition
+provider CFO,Inputs!D92,348228,KRW millions,2023,provider history,https://stockanalysis.com/quote/krx/090430/financials/cash-flow-statement/,provider CFO,up to KRW 1 million display rounding; narrow capex definition
+provider CFO,Inputs!E92,334510,KRW millions,2024,provider history,https://stockanalysis.com/quote/krx/090430/financials/cash-flow-statement/,provider CFO,up to KRW 1 million display rounding; narrow capex definition
+provider CFO,Inputs!F92,583840,KRW millions,2025,provider history,https://stockanalysis.com/quote/krx/090430/financials/cash-flow-statement/,provider CFO,up to KRW 1 million display rounding; narrow capex definition
+provider FCF,Inputs!B93,600225,KRW millions,2021,provider history,https://stockanalysis.com/quote/krx/090430/financials/cash-flow-statement/,provider FCF,up to KRW 1 million display rounding; narrow capex definition
+provider FCF,Inputs!C93,51608,KRW millions,2022,provider history,https://stockanalysis.com/quote/krx/090430/financials/cash-flow-statement/,provider FCF,up to KRW 1 million display rounding; narrow capex definition
+provider FCF,Inputs!D93,213683,KRW millions,2023,provider history,https://stockanalysis.com/quote/krx/090430/financials/cash-flow-statement/,provider FCF,up to KRW 1 million display rounding; narrow capex definition
+provider FCF,Inputs!E93,253506,KRW millions,2024,provider history,https://stockanalysis.com/quote/krx/090430/financials/cash-flow-statement/,provider FCF,up to KRW 1 million display rounding; narrow capex definition
+provider FCF,Inputs!F93,519222,KRW millions,2025,provider history,https://stockanalysis.com/quote/krx/090430/financials/cash-flow-statement/,provider FCF,up to KRW 1 million display rounding; narrow capex definition
+WACC step,Sensitivity!B4,0.005,decimal rate,scenario,grid convention,,sensitivity grid,
+growth step,Sensitivity!D4,0.005,decimal rate,scenario,grid convention,,sensitivity grid,
+multiple step,Sensitivity!F4,0.5,x,scenario,grid convention,,sensitivity grid,
+terminal capex/revenue,Inputs!B70,0.02,decimal rate,2031,linked original assumption,data/processed/assumptions.csv,2030 capex_pct_revenue linked from Inputs F19,not a validated sustainable reinvestment policy

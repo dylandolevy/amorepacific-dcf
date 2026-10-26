@@ -1,7 +1,15 @@
 metric,value,unit
-Market price,138000.0,KRW/share
-WACC,10.629203011712214,%
-Gordon implied share price,105126.44992157958,KRW/share
-Exit multiple implied share price,109139.9768978332,KRW/share
-Gordon upside/(downside),-23.821413100304657,%
-Gordon implied EV/EBITDA,8.971422405711834,x
+Market price,138000,KRW/common share
+WACC,10.5988983785012,%
+Gordon common price allocation,113654.63177649664,KRW/common share
+Exit common price allocation,118030.03389519338,KRW/common share
+Gordon upside/(downside),-17.64157117645171,%
+Exit upside/(downside),-14.470989931019284,%
+Gordon implied EV/EBITDA,9.016176069554962,x
+Cash less borrowing and lease debt,174477,KRW millions
+NCI book proxy deduction,54186,KRW millions
+Common equivalent shares,61849976.70869565,shares
+Gordon WACC plus 100 bps,101201.93885525108,KRW/common share
+Gordon terminal capex equals D&A diagnostic,81464.62453433151,KRW/common share
+Valuation date,2026-08-21,date
+Capital snapshot date,2025-12-31,date
